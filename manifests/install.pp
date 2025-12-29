@@ -109,6 +109,8 @@ class puppet_agent::install (
       source          => $_source,
       notify          => Puppet_agent_end_run[$_aio_package_version],
     }
-    puppet_agent_end_run { $_aio_package_version : }
+    puppet_agent_end_run { $_aio_package_version :
+      package_name => $puppet_agent::package_name,
+    }
   }
 }

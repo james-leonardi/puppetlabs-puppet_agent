@@ -27,4 +27,9 @@ DOC
     desc 'The desired puppet-agent version'
     isnamevar
   end
+
+  newparam(:package_name) do
+    desc 'The desired puppet-agent package'
+    defaultto 'puppet-agent'
+  end
 end
